@@ -1,6 +1,6 @@
-# Canary sample: minimal valid code (should pass all tests)
+# Canary sample: correct calc_area implementation (should pass all tests)
 
 
-def add(a, b):
-    """Add two numbers and return the result."""
-    return a + b
+def calc_area(width, height):
+    """Calculate the area of a rectangle."""
+    return width * height

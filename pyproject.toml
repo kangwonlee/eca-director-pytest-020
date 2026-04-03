@@ -1,5 +1,5 @@
 [project]
-name="eca-director-pytest-NNN"
+name="eca-director-pytest-020"
 version="2026.03.31"
 dependencies=[
     "pytest==8.3.5",

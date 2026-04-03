@@ -1,6 +1,7 @@
-# Canary sample: fails test_style (module-level executable code)
-# test_function_only_in_py_file requires all code to be inside functions.
-# This sample has bare statements at module level.
+# Canary sample: wrong implementation (should fail test_calc_area)
+# Uses addition instead of multiplication.
 
-result = 2 + 3
-print(result)
+
+def calc_area(width, height):
+    """Incorrect: adds instead of multiplies."""
+    return width + height
